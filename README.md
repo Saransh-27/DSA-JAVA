@@ -184,6 +184,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0137-single-number-ii) |
@@ -316,6 +317,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0062-unique-paths](https://github.com/Saransh-27/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Saransh-27/DSA-JAVA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Saransh-27/DSA-JAVA/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/Saransh-27/DSA-JAVA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0189-rotate-array) |
@@ -520,6 +522,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
 ## Primality Test
 |  |
