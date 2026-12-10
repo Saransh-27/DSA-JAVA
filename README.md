@@ -321,6 +321,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0189-rotate-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Saransh-27/DSA-JAVA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Saransh-27/DSA-JAVA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Saransh-27/DSA-JAVA/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Saransh-27/DSA-JAVA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
@@ -508,6 +509,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | ------- |
 | [0050-powx-n](https://github.com/Saransh-27/DSA-JAVA/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Saransh-27/DSA-JAVA/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Saransh-27/DSA-JAVA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Saransh-27/DSA-JAVA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
 ## Memoization
