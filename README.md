@@ -257,6 +257,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0344-reverse-string](https://github.com/Saransh-27/DSA-JAVA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Saransh-27/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/Saransh-27/DSA-JAVA/tree/master/0455-assign-cookies) |
+| [0556-next-greater-element-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0556-next-greater-element-iii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0680-valid-palindrome-ii) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/Saransh-27/DSA-JAVA/tree/master/0777-swap-adjacent-in-lr-string) |
@@ -327,6 +328,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0342-power-of-four](https://github.com/Saransh-27/DSA-JAVA/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Saransh-27/DSA-JAVA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
+| [0556-next-greater-element-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0556-next-greater-element-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saransh-27/DSA-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Saransh-27/DSA-JAVA/tree/master/0728-self-dividing-numbers) |
 | [0754-reach-a-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0754-reach-a-number) |
@@ -411,6 +413,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0171-excel-sheet-column-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/Saransh-27/DSA-JAVA/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Saransh-27/DSA-JAVA/tree/master/0389-find-the-difference) |
+| [0556-next-greater-element-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0556-next-greater-element-iii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/Saransh-27/DSA-JAVA/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0680-valid-palindrome-ii) |
