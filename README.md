@@ -92,6 +92,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0073-set-matrix-zeroes](https://github.com/Saransh-27/DSA-JAVA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Saransh-27/DSA-JAVA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
@@ -391,6 +392,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Saransh-27/DSA-JAVA/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0566-reshape-the-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Saransh-27/DSA-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/0867-transpose-matrix) |
@@ -408,6 +410,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0013-roman-to-integer](https://github.com/Saransh-27/DSA-JAVA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Saransh-27/DSA-JAVA/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Saransh-27/DSA-JAVA/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Saransh-27/DSA-JAVA/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Saransh-27/DSA-JAVA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0171-excel-sheet-column-number) |
@@ -525,6 +528,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
 ## Primality Test
@@ -547,4 +551,8 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/Saransh-27/DSA-JAVA/tree/master/1492-the-kth-factor-of-n) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
