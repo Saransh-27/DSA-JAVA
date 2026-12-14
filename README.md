@@ -85,6 +85,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Saransh-27/DSA-JAVA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Saransh-27/DSA-JAVA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Saransh-27/DSA-JAVA/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0059-spiral-matrix-ii) |
@@ -527,6 +528,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
@@ -555,4 +557,8 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
