@@ -5,9 +5,11 @@ class Solution {
         Arrays.fill(dp1, -1);
         int[] dp2 = new int[nums.length];
         Arrays.fill(dp2, -1);
-        int case1 = robb(nums, 0, nums.length-1, dp1);
-        int case2 = robb(nums, 1, nums.length, dp2);
-        return Math.max(case1, case2);
+        // We use separate DP arrays because the answer depends on both idx and end.
+        // The same idx can have different answers in the two ranges, so memoization must be reset.
+        int case1 = robb(nums, 0, nums.length-1, dp1); //we take 1st elem and ignore the last bcz they are adjcent.
+        int case2 = robb(nums, 1, nums.length, dp2); //we skip 1st elem and take the last.
+        return Math.max(case1, case2); //Here we return the max of both cases.
     }
 
     public int robb(int[] nums, int idx, int end, int[] dp){
