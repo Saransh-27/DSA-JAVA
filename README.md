@@ -104,6 +104,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0162-find-peak-element](https://github.com/Saransh-27/DSA-JAVA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Saransh-27/DSA-JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/Saransh-27/DSA-JAVA/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Saransh-27/DSA-JAVA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Saransh-27/DSA-JAVA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
@@ -462,6 +463,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0053-maximum-subarray](https://github.com/Saransh-27/DSA-JAVA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Saransh-27/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0063-unique-paths-ii) |
+| [0198-house-robber](https://github.com/Saransh-27/DSA-JAVA/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/Saransh-27/DSA-JAVA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/Saransh-27/DSA-JAVA/tree/master/1668-maximum-repeating-substring) |
