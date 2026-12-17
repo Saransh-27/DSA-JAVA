@@ -130,6 +130,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0922-sort-array-by-parity-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Saransh-27/DSA-JAVA/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0977-squares-of-a-sorted-array) |
+| [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 | [0989-add-to-array-form-of-integer](https://github.com/Saransh-27/DSA-JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Saransh-27/DSA-JAVA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1023-camelcase-matching](https://github.com/Saransh-27/DSA-JAVA/tree/master/1023-camelcase-matching) |
@@ -210,6 +211,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Saransh-27/DSA-JAVA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/Saransh-27/DSA-JAVA/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/Saransh-27/DSA-JAVA/tree/master/0868-binary-gap) |
+| [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Saransh-27/DSA-JAVA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Saransh-27/DSA-JAVA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/1486-xor-operation-in-an-array) |
@@ -404,6 +406,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0566-reshape-the-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Saransh-27/DSA-JAVA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/0867-transpose-matrix) |
+| [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Saransh-27/DSA-JAVA/tree/master/1030-matrix-cells-in-distance-order) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Saransh-27/DSA-JAVA/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -545,6 +548,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
+| [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -579,4 +583,8 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
