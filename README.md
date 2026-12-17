@@ -85,6 +85,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Saransh-27/DSA-JAVA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Saransh-27/DSA-JAVA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Saransh-27/DSA-JAVA/tree/master/0056-merge-intervals) |
@@ -173,6 +174,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0001-two-sum](https://github.com/Saransh-27/DSA-JAVA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Saransh-27/DSA-JAVA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Saransh-27/DSA-JAVA/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/Saransh-27/DSA-JAVA/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/Saransh-27/DSA-JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
@@ -394,6 +396,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 | [0059-spiral-matrix-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Saransh-27/DSA-JAVA/tree/master/0073-set-matrix-zeroes) |
@@ -535,6 +538,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
@@ -568,6 +572,11 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
