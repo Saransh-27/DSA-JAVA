@@ -335,6 +335,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Saransh-27/DSA-JAVA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Saransh-27/DSA-JAVA/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/Saransh-27/DSA-JAVA/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/Saransh-27/DSA-JAVA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0556-next-greater-element-iii) |
@@ -473,6 +474,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0198-house-robber](https://github.com/Saransh-27/DSA-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/Saransh-27/DSA-JAVA/tree/master/0338-counting-bits) |
+| [0343-integer-break](https://github.com/Saransh-27/DSA-JAVA/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/Saransh-27/DSA-JAVA/tree/master/1668-maximum-repeating-substring) |
 | [1871-jump-game-vii](https://github.com/Saransh-27/DSA-JAVA/tree/master/1871-jump-game-vii) |
