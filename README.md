@@ -86,6 +86,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0027-remove-element](https://github.com/Saransh-27/DSA-JAVA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Saransh-27/DSA-JAVA/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Saransh-27/DSA-JAVA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Saransh-27/DSA-JAVA/tree/master/0056-merge-intervals) |
@@ -544,6 +545,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Saransh-27/DSA-JAVA/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Saransh-27/DSA-JAVA/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/Saransh-27/DSA-JAVA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Saransh-27/DSA-JAVA/tree/master/0078-subsets) |
