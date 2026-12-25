@@ -109,6 +109,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0189-rotate-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Saransh-27/DSA-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Saransh-27/DSA-JAVA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Saransh-27/DSA-JAVA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
@@ -554,6 +555,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0079-word-search](https://github.com/Saransh-27/DSA-JAVA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Saransh-27/DSA-JAVA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0216-combination-sum-iii) |
 | [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
 ## Primality Test
 |  |
