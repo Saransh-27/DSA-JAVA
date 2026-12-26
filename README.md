@@ -336,6 +336,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0189-rotate-array](https://github.com/Saransh-27/DSA-JAVA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Saransh-27/DSA-JAVA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Saransh-27/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/Saransh-27/DSA-JAVA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Saransh-27/DSA-JAVA/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Saransh-27/DSA-JAVA/tree/master/0343-integer-break) |
@@ -476,6 +477,7 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 | [0063-unique-paths-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/Saransh-27/DSA-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/Saransh-27/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/Saransh-27/DSA-JAVA/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/Saransh-27/DSA-JAVA/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/Saransh-27/DSA-JAVA/tree/master/0509-fibonacci-number) |
@@ -595,4 +597,16 @@ Every algorithm program includes a comprehensive block comment (`/* ... */`) con
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/Saransh-27/DSA-JAVA/tree/master/0980-unique-paths-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Saransh-27/DSA-JAVA/tree/master/0279-perfect-squares) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Saransh-27/DSA-JAVA/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Saransh-27/DSA-JAVA/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
